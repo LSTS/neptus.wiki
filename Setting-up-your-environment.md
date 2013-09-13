@@ -1,0 +1,3 @@
+In order to run Neptus, first you need to install a Java version 1.7 run time environment (JRE). Moreover, if you want to  extend Neptus, you need to have a Java Development Kit (JDK) so that you can compile and package your code into a jar plug-in. So _download the latest Java JDK from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html)_.
+
+After installing the JDK, you should _install the latest Eclipse IDE (Kepler at the time of writing) from [here](http://www.eclipse.org/downloads/)_.
