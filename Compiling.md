@@ -21,4 +21,18 @@ The previous step will compile and package the code into jar files. To start the
 
     $> neptus.bat
 
+To start the Neptus Mission Review and Analysis application (replace `./neptus.sh` with `neptus.bat` if you're in Windows):
+
+    $> ./neptus.sh mra
+
+To revise an LSF log folder (replace `./neptus.sh` with `neptus.bat` if you're in Windows):
+
+    $> ./neptus.sh -f <path to lsf file or folder>
+
+To open a console (replace `./neptus.sh` with `neptus.bat` if you're in Windows):
+
+    $> ./neptus.sh -f <path to .ncon file that has console layout definition>
+
+
+
 
