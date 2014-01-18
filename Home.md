@@ -1,9 +1,7 @@
 ## Getting started using Neptus
 * [[Requirements]]
-* [[Obtaining]]
 * [[Compiling]]
 * [[Running]]
-* [[Using]]
 
 ## Development cookbooks
 * [[Setting up your environment]]
