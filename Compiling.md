@@ -8,7 +8,17 @@ Open a command-line prompt clone neptus into a folder of your choosing:
 
 Inside the directory of the cloned project, run `ant`:
 
-    $> cd neptus/
+    $> cd neptus
     $> ant
     Buildfile: /home/user/neptus/build.xml
     (...)
+
+The previous step will compile and package the code into jar files. To start the Neptus workspace under Linux type:
+
+    $> ./neptus.sh
+
+The previous step will compile and package the code into jar files. To start the Neptus workspace under Windows type:
+
+    $> neptus.bat
+
+
