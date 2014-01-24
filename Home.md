@@ -3,6 +3,9 @@
 * [[Compiling]]
 * [[Running]]
 
+## Install dependencies
+* [[Install vtk library]]
+
 ## Development cookbooks
 * [[Setting up your environment]]
 * [[Creating your first plug-in]]
