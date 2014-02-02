@@ -1,4 +1,4 @@
-### Install the Visualization toolkit on your SO
+### Install the Visualization toolkit on your OS
 The Visualization toolkit (Kitware) - [http://www.vtk.org/](http://www.vtk.org/) - open-source software for 3D computer graphics, image processing and visualization.
 
 ## Relevant Information
@@ -13,4 +13,4 @@ sudo apt-get install libvtk5.8 libvtk-java
 
 ## Windows
 - Install Cmake;
-- Install Vi
+- Install Microsoft Visual Studio 2013 Express [MVS 2013 Express](http://www.microsoft.com/en-us/download/details.aspx?id=40787)
