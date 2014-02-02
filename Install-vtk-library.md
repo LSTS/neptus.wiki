@@ -13,4 +13,4 @@ sudo apt-get install libvtk5.8 libvtk-java
 
 ## Windows
 - Install Cmake;
-- Install Microsoft Visual Studio 2013 Express [MVS 2013 Express](http://www.microsoft.com/en-us/download/details.aspx?id=40787)
+- Install Microsoft Visual Studio 2013 Express -[MVS 2013 Express](http://www.microsoft.com/en-us/download/details.aspx?id=40787);
