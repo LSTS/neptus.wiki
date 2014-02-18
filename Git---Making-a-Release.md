@@ -29,3 +29,9 @@ Edit the build.xml file and find the following properties:
   increases the value, that is for version 3.1.0 the name will be 14.02. If a patch release
   is done we add a letter. That is for v3.0.1 will be named 14.01a, and so on.
 
+  So the steps for creating a release are:
+
+  * Change to _develop_ branch.
+
+  * Commit the _build.xml_ file with the following commit message:
+  *Preparing Neptus version A.B.C.*
