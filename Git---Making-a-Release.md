@@ -51,6 +51,8 @@ So the steps for creating a release are:
 
   * Push the new branch and tag to the remote server.
 
+  * Checkout the created tag and create the installers.
+
 
 Patch Releases
 --------------
@@ -72,3 +74,4 @@ this type of release, proceed as follows:
   * Create an annotated tag named 'neptus-A.B.C_NAME', with commit 
     message *Releasing Neptus vA.B.c NAME.*
 
+  * Checkout the created tag and create the installers.
