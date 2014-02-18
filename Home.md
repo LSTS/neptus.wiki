@@ -2,6 +2,7 @@
 * [[Requirements]]
 * [[Compiling]]
 * [[Running]]
+* [[Git - Making a Release]]
 
 ## Install dependencies
 * [[Install vtk library]]
