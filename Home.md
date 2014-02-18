@@ -2,6 +2,7 @@
 * [[Requirements]]
 * [[Compiling]]
 * [[Running]]
+* [[Git - Neptus Branches and Rules]]
 * [[Git - Making a Release]]
 
 ## Install dependencies
