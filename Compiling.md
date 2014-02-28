@@ -1,4 +1,4 @@
-Neptus requires an installation of the [Apache Ant](http://ant.apache.org/) build system for compilation.
+Neptus requires an installation of the [Apache Ant](http://ant.apache.org/) build system for compilation. In adition you have to have git on the PATH in the shell you run ant.
 
 Open a command-line prompt clone neptus into a folder of your choosing:
 
