@@ -37,7 +37,7 @@ So the steps for creating a release are:
   * Commit the _build.xml_ file with the following commit message:
   *Preparing Neptus version A.B.C.*
 
-  * Create a branch named 'release/A.B.0' based on 'develop'.
+  * Create a branch named 'release/A.B.x' based on 'develop'.
 
   * If is needed same additional changes, they MUST be worked in this branch.
 
@@ -61,8 +61,7 @@ Patch releases are small fixes to an already existing release. For
 example, release 3.0.1 is a patch release of version 3.0.0. To perform
 this type of release, proceed as follows:
 
-  * Checkout the branch from the tag created 'neptus-A.B.C_NAME' into _hotfix/neptus-A.B.c_,
-    where _c = C + 1_.
+  * Checkout the branch from the tag created 'neptus-A.B.C_NAME' into _release/neptus-A.B.x_ (or reuse the branch already in place for the release A.B.x).
 
   * Set the build.xml properties described above.
 
@@ -72,6 +71,6 @@ this type of release, proceed as follows:
     and then into _develop_. Only then the final tagging is done.
 
   * Create an annotated tag named 'neptus-A.B.C_NAME', with commit 
-    message *Releasing Neptus vA.B.c NAME.*
+    message *Releasing Neptus vA.B.C NAME.*
 
   * Checkout the created tag and create the installers.
