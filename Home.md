@@ -1,3 +1,8 @@
+## Documentation
+
+Check out more information about Neptus in [lsts.pt](http://lsts.pt/software/neptus)
+Documentation available [here](https://lsts.pt/neptus/manual/trunk/).
+
 ## Getting started using Neptus
 * [[Requirements]]
 * [[Compiling]]
