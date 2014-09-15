@@ -19,8 +19,6 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 ## Development cookbooks
 * [[Setting up your environment]]
 * [[Creating your first plug-in]]
-* [[Developing a new map interaction]]
-* [[Developing a new map layer]]
 * [[Adding a new vehicle]]
 
 ## Rules for Content Creation
