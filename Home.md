@@ -12,9 +12,6 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Requirements]]
 * [[Compiling]]
 * [[Running]]
-* [[Creating the Installers]]
-* [[Git - Neptus Branches and Rules]]
-* [[Git - Making a Release]]
 
 ## Install dependencies
 * [[Install vtk library]]
@@ -25,5 +22,9 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Developing a new map interaction]]
 * [[Developing a new map layer]]
 * [[Adding a new vehicle]]
+
+## Rules for Content Creation
+* [[Git - Neptus Branches and Rules]]
+* [[Git - Making a Release]]
 
 For discussion of anything related to Neptus or our toolchain join our [google group](https://groups.google.com/forum/#!forum/lsts-toolchain).
