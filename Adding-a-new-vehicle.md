@@ -9,7 +9,7 @@ The _properties_ sets vehicle basic characteristics as the name, id, and appeara
 
 ## Sample file
 So let us look of a basic sample file with a vehicle supporting only GoTo. File _99-foo-1.nvcl_.
-
+````xml
     <?xml version="1.0" encoding="UTF-8"?>
     <system xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="..\src\schemas\neptus-vehicle.xsd">
         <properties>
@@ -85,4 +85,4 @@ So let us look of a basic sample file with a vehicle supporting only GoTo. File 
             </console>
         </consoles>
     </system>
-
+````
