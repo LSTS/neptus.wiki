@@ -20,14 +20,16 @@ Edit the *build.xml* file and find the following properties:
   * For version 3.0.0, set *version.MAJOR* to 3,
   *version.MINOR* to 0, and *version.PATCH* to 0.
 
-  * For version 3.0.0rc1 (release candidate 1), set *version.MAJOR* to 3,
-  *version.MINOR* to 0, and *version.PATCH* to 0. Additionally set the  
-  *version.DEVELOPER* to rc1.
+  * For version 3.0.0-rc1 (release candidate 1), set *version.MAJOR* to "3",
+  *version.MINOR* to "0", and *version.PATCH* to "0". Additionally set the  
+  *version.DEVELOPER* to "-rc1".
 
-  * Usually we name a release by the year which was made. Meaning, the *release.NAME*
-  is in this case 14.01 because it is the first release of the year 2014. Every minor release
-  increases the value, that is for version 3.1.0 the name will be 14.02. If a patch release
-  is done we add a letter. That is for v3.0.1 will be named 14.01a, and so on.
+  * Usually we name a release by the year is made. That is the *release.NAME*.
+  In this case is the 14.01 because is the first of the year 2014. Every minor release
+  increases the value, that is for version 3.1.0 the name will be 14.02. 
+  That is for v3.0.1 will be named 14.01 (if IMC compatible), and so on.
+
+  * The same named release is IMC compatible.
 
 So the steps for creating a release are:
 
@@ -38,10 +40,10 @@ So the steps for creating a release are:
 5. If is needed same additional changes, they MUST be worked in this branch.
 6. Increment by one the *version_MINOR* variable of branch 'develop'.
 7. Before releasing you should merge the changes in the new branch into _master_  and then into _develop_. Only then the final tagging is done.
-8. Create an annotated tag named 'neptus-A.B.0_NAME', with commit 
-    message *Releasing Neptus vA.B.0 NAME.*
+8. Create an annotated tag named 'neptus-A.B.0_NAME' (or 'neptus-A.B.0-rcX_NAME' for RC version), with commit 
+    message *Releasing Neptus vA.B.0[-rcX] NAME.*
 9. Push the new branch and tag to the remote server.
-10. Checkout the created tag and create the installers.
+10. Checkout the created tag, compile it and create the installers.
 
 Patch Releases
 --------------
@@ -55,6 +57,6 @@ this type of release, proceed as follows:
 1. Make your changes.
 1. Before releasing you should merge the changes in the new branch into _master_ 
     and then into _develop_. Only then the final tagging is done.
-1. Create an annotated tag named 'neptus-A.B.C_NAME', with commit 
-    message *Releasing Neptus vA.B.C NAME.*
-1. Checkout the created tag and create the installers.
+1. Create an annotated tag named 'neptus-A.B.C[-rcX]_NAME', with commit 
+    message *Releasing Neptus vA.B.C[-rcX] NAME.*
+1. Checkout the created tag, compile it and create the installers.
