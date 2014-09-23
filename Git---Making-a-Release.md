@@ -1,13 +1,13 @@
-As already known, there are two main branches in Neptus. The _master_ the is the stable branch and is where the official releases are borne. The other branch is the _develop_. This one is used to integrate the changes and bring Neptus forward.
+As already known, there are two main branches in Neptus. The _master_ is the stable branch and is where the official releases are born. The other branch is the _develop_. This one is used to integrate changes and evolve Neptus with new features.
 
 The version in Neptus is structured as follows: *version.MAJOR*, *version.MINOR*, *version.PATCH*.
 
 Major/Minor Releases
 --------------------
 
-This happens when the develop branch reach a stable or releasable stage. At this stage we should proceed as follows.
+This happens when the develop branch reaches a stable (releasable) stage. At this stage we should proceed as follows.
 
-Edit the build.xml file and find the following properties:
+Edit the *build.xml* file and find the following properties:
 
 	<property name="version.MAJOR" value="3" />
 	<property name="version.MINOR" value="0" />
@@ -24,12 +24,11 @@ Edit the build.xml file and find the following properties:
   *version.MINOR* to 0, and *version.PATCH* to 0. Additionally set the  
   *version.DEVELOPER* to rc1.
 
-  * Usually we name a release by the year is made. That is the *release.NAME*.
-  In this case is the 14.01 because is the first of the year 2014. Every minor release
+  * Usually we name a release by the year which was made. Meaning, the *release.NAME*
+  is in this case 14.01 because it is the first release of the year 2014. Every minor release
   increases the value, that is for version 3.1.0 the name will be 14.02. If a patch release
   is done we add a letter. That is for v3.0.1 will be named 14.01a, and so on.
 
-  
 So the steps for creating a release are:
 
   * Change to _develop_ branch.
