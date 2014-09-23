@@ -31,27 +31,17 @@ Edit the *build.xml* file and find the following properties:
 
 So the steps for creating a release are:
 
-  * Change to _develop_ branch.
-
-  * Commit the _build.xml_ file with the following commit message:
-  *Preparing Neptus version A.B.C.*
-
-  * Create a branch named 'release/A.B.x' based on 'develop'.
-
-  * If is needed same additional changes, they MUST be worked in this branch.
-
-  * Increment by one the *version_MINOR* variable of branch 'develop'.
-
-  * Before releasing you should merge the changes in the new branch into _master_ 
-    and then into _develop_. Only then the final tagging is done.
-
-  * Create an annotated tag named 'neptus-A.B.0_NAME', with commit 
+1. Change to _develop_ branch.
+2. Commit the _build.xml_ file with the following commit message:
+3. Preparing Neptus version A.B.C.*
+4. Create a branch named 'release/A.B.x' based on 'develop'.
+5. If is needed same additional changes, they MUST be worked in this branch.
+6. Increment by one the *version_MINOR* variable of branch 'develop'.
+7. Before releasing you should merge the changes in the new branch into _master_  and then into _develop_. Only then the final tagging is done.
+8. Create an annotated tag named 'neptus-A.B.0_NAME', with commit 
     message *Releasing Neptus vA.B.0 NAME.*
-
-  * Push the new branch and tag to the remote server.
-
-  * Checkout the created tag and create the installers.
-
+9. Push the new branch and tag to the remote server.
+10. Checkout the created tag and create the installers.
 
 Patch Releases
 --------------
@@ -60,16 +50,11 @@ Patch releases are small fixes to an already existing release. For
 example, release 3.0.1 is a patch release of version 3.0.0. To perform
 this type of release, proceed as follows:
 
-  * Checkout the branch from the tag created 'neptus-A.B.C_NAME' into _release/neptus-A.B.x_ (or reuse the branch already in place for the release A.B.x).
-
-  * Set the build.xml properties described above.
-
-  * Make your changes.
-
-  * Before releasing you should merge the changes in the new branch into _master_ 
+1. Checkout the branch from the tag created 'neptus-A.B.C_NAME' into _release/neptus-A.B.x_ (or reuse the branch already in place for the release A.B.x).
+1. Set the build.xml properties described above.
+1. Make your changes.
+1. Before releasing you should merge the changes in the new branch into _master_ 
     and then into _develop_. Only then the final tagging is done.
-
-  * Create an annotated tag named 'neptus-A.B.C_NAME', with commit 
+1. Create an annotated tag named 'neptus-A.B.C_NAME', with commit 
     message *Releasing Neptus vA.B.C NAME.*
-
-  * Checkout the created tag and create the installers.
+1. Checkout the created tag and create the installers.
