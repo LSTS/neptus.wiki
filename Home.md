@@ -21,6 +21,9 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Creating your first plug-in]]
 * [[Adding a new vehicle]]
 
+## Workshops
+* 2014-11-17: [[An Open Source Software Suite for Air and Ocean|https://github.com/LSTS/dune/wiki/Workshops/Workshop-2014-11-17.pdf]]
+
 ## Rules for Content Creation
 * [[Git - Neptus Branches and Rules]]
 * [[Git - Making a Release]]
