@@ -2,4 +2,4 @@ In order to run Neptus, you should have at least 1 GB of available RAM memory, a
 
 Neptus supports both 32 and 64 bit architectures and is continuously tested under Windows and Linux operating systems.
 
-Neptus requires a Java Runtime (version 1.7+) for execution. For compilation, Neptus requires a Java Development Kit (version 1.7+). You can always download the latest Java release from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
+Neptus requires a Java Runtime (version 1.8) for execution. For compilation, Neptus requires a Java Development Kit (version 1.8). You can always download the latest Java release from [here](http://www.oracle.com/technetwork/java/javase/downloads/index.html).
