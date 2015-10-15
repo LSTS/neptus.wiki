@@ -15,7 +15,7 @@ sudo apt-get install libvtk5.8 libvtk-java
 
 ### For Win 64 bits
 
- - You can install the following [VTK-5.10.1-x64-64bit.exe](https://feupload.fe.up.pt/get/Of38qAYf7NY2NVP)
+ - You can install the following [VTK-5.10.1-x64-64bit.exe](https://drive.google.com/file/d/0ByeXezPbdIZjZmhZcjVLdVRtaHc/view?usp=sharing)
 
 ### Compile it yourself to install it
 - Install Cmake;
