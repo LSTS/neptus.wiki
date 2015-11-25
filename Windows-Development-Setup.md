@@ -5,7 +5,6 @@
 2. Apache Ant (get it from [here](http://ant.apache.org/bindownload.cgi))
  * You need to add it to the path of your system (System properties -> Environment Variables -> %Path%)
  * You need also to set the JAVA_HOME variable to where you installed the JDK.
-```Example: set JAVA_HOME="c:\Programs\jdk1.8_56\"```
 3. git (get it from [here](https://git-scm.com/download/win))
  * You'll have to choose to install git in the command line   
  * You'll need to restart your computer in order to use it from the command line.
