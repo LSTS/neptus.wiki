@@ -18,4 +18,4 @@ sudo apt-get install libopencv2.4-jni
 
 ### For Win 64 bits
 
- - Run [OpenCV-2.4.11-x64-64bit.exe](https://drive.google.com/open?id=0BwIqQZURsztKeUlaZnZjaWNaLUU) and select Program Files location, to extract OpenCv.
+ - Run [OpenCV-2.4.11-x64-64bit.exe](https://drive.google.com/open?id=0BwIqQZURsztKbExQMVhNbkVwU3M) and select Program Files location, to extract OpenCv.
