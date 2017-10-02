@@ -71,8 +71,8 @@ We used NSIS (nsis.sourceforge.net). We included the Mingw-w64 v3.3.0 library de
 
 Mingw-w64 v3.3.0 (win-builds.org)
  - Library dependencies found in MinGW bin sub-folder:
- - - LIBGCC_S_SEH-1.DLL
- - - LIBSTDC++-6.DLL
- - - LIBWINPTHREAD-1.DLL
- - - LIBDL-1.DLL
- - - LIBEVIL-1.DLL
+   - LIBGCC_S_SEH-1.DLL
+   - LIBSTDC++-6.DLL
+   - LIBWINPTHREAD-1.DLL
+   - LIBDL-1.DLL
+   - LIBEVIL-1.DLL
