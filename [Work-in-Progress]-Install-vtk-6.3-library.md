@@ -64,7 +64,7 @@ _NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in 
  - Go to the build directory
  - Run “make install”
 
-![Terminal com erro](https://drive.google.com/file/d/0B2Vm00ekRkxlRjQxVjhkMnZSVWs/view)
+![Terminal com erro](https://drive.google.com/a/lsts.pt/uc?id=0B2Vm00ekRkxlRjQxVjhkMnZSVWs&s=s.jpg)
 
 ## Create installer
 
