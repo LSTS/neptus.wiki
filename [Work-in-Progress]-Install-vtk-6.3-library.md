@@ -61,6 +61,6 @@ Add “...\bin” folder to “Path” in Environment Variables
  - Wait until it finishes (can take over half an hour)
 NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in the file ‘xmlmodule.c’ stating that 'RTLD_NOW' is undeclared. We were required to declare it in the file in question. The value for 'RTLD_NOW' be found in the header located in the MinGW sub-folder “...\include\evil-1\dlfcn.h”. In our case the declaration is “# define RTLD_NOW     0x00002”. Add this in the file ‘xmlmodule.c’, before the function 'xmlModulePlatformOpen'.
 
-Open a Command Prompt window as an Administrator
-Go to the build directory
-Run “make install”
+ - Open a Command Prompt window as an Administrator
+ - Go to the build directory
+ - Run “make install”
