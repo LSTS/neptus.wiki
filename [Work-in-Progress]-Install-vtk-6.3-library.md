@@ -43,7 +43,7 @@ Add “...\bin” folder to “Path” in Environment Variables
 
 ## Run
 
-# CMake (GUI)
+### CMake (GUI)
  - Choose source and build locations
  - Press “Configure”
  - Choose “MinGW Makefiles” and “Use default native compilers”
@@ -54,7 +54,7 @@ Add “...\bin” folder to “Path” in Environment Variables
  - Press “Configure” again until there is no red left
  - Press “Generate”
 
-# Make VTK6.3
+### Make VTK6.3
  - Open a Command Prompt window
  - Go to the build directory
  - Run “make all”
