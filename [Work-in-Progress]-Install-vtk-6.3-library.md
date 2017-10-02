@@ -34,12 +34,12 @@ Define ANT_OPTS=”-Xms10m -Xmx912m”
 Choose “Add to system PATH” when asked during installation
 
  - Make v3.81 (gnuwin32.sourceforge.net) |
-Add “...\bin” folder to “Path” in Environment Variables
+_Add “...\bin” folder to “Path” in Environment Variables_
 
  - Win-builds v1.5.0 (win-builds.org) |
-Choose “x86-64”
-Hit “Process”
-Add “...\bin” folder to “Path” in Environment Variables
+_Choose “x86-64”_
+_Hit “Process”_
+_Add “...\bin” folder to “Path” in Environment Variables_
 
 ## Run
 
@@ -59,7 +59,7 @@ Add “...\bin” folder to “Path” in Environment Variables
  - Go to the build directory
  - Run “make all”
  - Wait until it finishes (can take over half an hour) |
-NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in the file ‘xmlmodule.c’ stating that 'RTLD_NOW' is undeclared. We were required to declare it in the file in question. The value for 'RTLD_NOW' be found in the header located in the MinGW sub-folder “...\include\evil-1\dlfcn.h”. In our case the declaration is “# define RTLD_NOW     0x00002”. Add this in the file ‘xmlmodule.c’, before the function 'xmlModulePlatformOpen'.
+_NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in the file ‘xmlmodule.c’ stating that 'RTLD_NOW' is undeclared. We were required to declare it in the file in question. The value for 'RTLD_NOW' be found in the header located in the MinGW sub-folder “...\include\evil-1\dlfcn.h”. In our case the declaration is “# define RTLD_NOW     0x00002”. Add this in the file ‘xmlmodule.c’, before the function 'xmlModulePlatformOpen'._
 
  - Open a Command Prompt window as an Administrator
  - Go to the build directory
