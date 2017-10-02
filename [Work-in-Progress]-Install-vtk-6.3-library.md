@@ -10,13 +10,13 @@ sudo apt-get install libvtk6.3 libvtk-java
 
 ## Other distros
 
-Download [this compressed file](???) and extract it into your Neptus folder.
+Download [this compressed file](https://drive.google.com/open?id=0B2Vm00ekRkxlbm9wYnFDNmhnRzQ) and extract it into your Neptus folder.
 
 ## Windows
 (VTK compiled using MinGW-w64)
 ### For Win 64 bits
 
- - You can install the following [VTK-6.3.0-x64-64bit.exe](???)
+ - You can install the following [VTK-6.3.0-x64-64bit.exe](https://drive.google.com/open?id=0B2Vm00ekRkxlTGY4RmZBUFpUNU0)
 
 ### Compile it yourself to install it
 
