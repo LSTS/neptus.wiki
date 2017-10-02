@@ -67,7 +67,7 @@ _NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in 
 
 ## Create installer
 
-We used NSIS (nsis.sourceforge.net). We included the Mingw-w64 v3.3.0 library dependencies below in the VTK lib sub-folder.
+We used NSIS ([nsis.sourceforge.net](nsis.sourceforge.net)). We included the Mingw-w64 v3.3.0 library dependencies below in the VTK lib sub-folder.
 
 Mingw-w64 v3.3.0 (win-builds.org)
  - Library dependencies found in MinGW bin sub-folder:
