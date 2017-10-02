@@ -30,13 +30,37 @@ Defined JAVA_HOME and ANT_HOME
 (www.mkyong.com/ant/how-to-install-apache-ant-on-windows/) |
 Define ANT_OPTS=”-Xms10m -Xmx912m”
 
- - CMake v3.9.1 x64 (cmake.org)
+ - CMake v3.9.1 x64 (cmake.org) |
 Choose “Add to system PATH” when asked during installation
 
- - Make v3.81 (gnuwin32.sourceforge.net)
+ - Make v3.81 (gnuwin32.sourceforge.net) |
 Add “...\bin” folder to “Path” in Environment Variables
 
- - Win-builds v1.5.0 (win-builds.org)
+ - Win-builds v1.5.0 (win-builds.org) |
 Choose “x86-64”
 Hit “Process”
 Add “...\bin” folder to “Path” in Environment Variables
+
+## Run
+
+# CMake (GUI)
+ - Choose source and build locations
+ - Press “Configure”
+ - Choose “MinGW Makefiles” and “Use default native compilers”
+ - After processing the files, the option should be highlighted in red
+ - Tick “VTK_WRAP_JAVA”
+ - Press “Configure” again
+ - After processing the files, the options highlighted in red should be less
+ - Press “Configure” again until there is no red left
+ - Press “Generate”
+
+# Make VTK6.3
+ - Open a Command Prompt window
+ - Go to the build directory
+ - Run “make all”
+ - Wait until it finishes (can take over half an hour)
+NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in the file ‘xmlmodule.c’ stating that 'RTLD_NOW' is undeclared. We were required to declare it in the file in question. The value for 'RTLD_NOW' be found in the header located in the MinGW sub-folder “...\include\evil-1\dlfcn.h”. In our case the declaration is “# define RTLD_NOW     0x00002”. Add this in the file ‘xmlmodule.c’, before the function 'xmlModulePlatformOpen'.
+
+Open a Command Prompt window as an Administrator
+Go to the build directory
+Run “make install”
