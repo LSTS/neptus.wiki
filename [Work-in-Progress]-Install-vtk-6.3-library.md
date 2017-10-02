@@ -60,7 +60,7 @@ _Add “...\bin” folder to “Path” in Environment Variables_
  - Run “make all”
  - Wait until it finishes (can take over half an hour) |
 _NOTE: We came across an error in a function called 'xmlModulePlatformOpen', in the file ‘xmlmodule.c’ stating that 'RTLD_NOW' is undeclared. We were required to declare it in the file in question. The value for 'RTLD_NOW' can be found in the header located in the MinGW sub-folder “...\include\evil-1\dlfcn.h”. In our case the declaration is “# define RTLD_NOW     0x00002”. Add this in the file ‘xmlmodule.c’, before the function 'xmlModulePlatformOpen'._
-![](https://drive.google.com/open?id=0B2Vm00ekRkxlRjQxVjhkMnZSVWs)
+![Terminal com erro](https://drive.google.com/open?id=0B2Vm00ekRkxlRjQxVjhkMnZSVWs)
  - Open a Command Prompt window as an Administrator
  - Go to the build directory
  - Run “make install”
