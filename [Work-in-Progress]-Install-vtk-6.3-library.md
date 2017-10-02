@@ -26,12 +26,12 @@ Operative System we used: Windows 10 x64
  - Java JDK 1.8.0 build 131 (oracle.com)
 
  - Apache Ant v1.10.1 (ant.apache.org) |
-Defined JAVA_HOME and ANT_HOME
-(www.mkyong.com/ant/how-to-install-apache-ant-on-windows/) |
-Define ANT_OPTS=”-Xms10m -Xmx912m”
+_Defined JAVA_HOME and ANT_HOME_
+_(www.mkyong.com/ant/how-to-install-apache-ant-on-windows/) |_
+_Define ANT_OPTS=”-Xms10m -Xmx912m”_
 
  - CMake v3.9.1 x64 (cmake.org) |
-Choose “Add to system PATH” when asked during installation
+_Choose “Add to system PATH” when asked during installation_
 
  - Make v3.81 (gnuwin32.sourceforge.net) |
 _Add “...\bin” folder to “Path” in Environment Variables_
