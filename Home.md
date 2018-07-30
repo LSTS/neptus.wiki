@@ -17,6 +17,9 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Install vtk library]]
 * [[Install OpenCv library]]
 
+## Basics
+* [[Plotting tutorial]]
+
 ## Development cookbooks
 * [[Setting up your environment]]
 * [[Creating your first plug-in]]
