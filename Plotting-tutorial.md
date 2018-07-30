@@ -1,4 +1,4 @@
-### Neptus plotting tutorial
+### Basic plotting in Neptus
 Neptus has the capability to plot IMC messages, using the _Real-Time plot_ (found in _Viev_) 
 In the [DUNE _Task Interactions_ tutorial](https://github.com/LSTS/dune/wiki/Task-Interactions), we displayed the temperature by printing it to the command line. This way of displaying values is only appropriate for debugging purposes, as it is difficult to follow multiple values, and it is difficult to spot changes and trends. Instead, we will use the plotting capabilities of neptus to display the values. This will also show how you can modify DUNE config parameters from Neptus, in real time.
 
@@ -40,10 +40,12 @@ Transports = Temperature
         temperature_p2: ${Temperature.Producer2.value};
         ```
         Ahh, much better: now each of the two producers have their own line in the plot.
-*	To illustrate a point, we will adjust the temperature from the two tasks, by adjusting 
+### Using multiple Real-Time plots
+To illustrate a point, we will adjust the temperature from the two tasks, by adjusting 
     *	Open _System configuration_ for the *x8-00*, and check _Access developer parameters_. A list of Tasks, and their corresponding parameters, should appear.
     *	Change _Mean value_ under Producer1 to 0.1 and Temperature under Producer2 to 100. Click _Send_
     *	What happens in the plot? It would be difficult to spot small changes in the temperatures, since the range of the two temperatures differ. 
     * To see the dynamics of both signals, we will move _temperature\_p2_ to its own plot:
         * Open _View_->_Plugin Manager_, select _Real-Time plot_ in the list on the left, and click _Add_. Another _Real-Time plot_ item should appear in the _View_-menu. Move `temperature_p2: ${Temperature.Producer2.value};` to the _Settings_ text field of this new plot.
-* Basic math operations: If you want to display the temperature from Producer 2 to be displayed in Fahrenheit instead, you could change the text field to `temperature_p2: ${Temperature.Producer2.value}*1.8 + 32;` This is perhaps more useful when converting radians to degrees: `pitch: ${EstimatedState.theta}*180/Math.PI`
+### Basic math operations
+If you want to display the temperature from Producer 2 to be displayed in Fahrenheit instead, you could change the text field to `temperature_p2: ${Temperature.Producer2.value}*1.8 + 32;` This is perhaps more useful when converting radians to degrees: `pitch: ${EstimatedState.theta}*180/Math.PI`. Other basic math operations are also available, e.g. Math.sin.
