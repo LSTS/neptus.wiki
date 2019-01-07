@@ -2,7 +2,7 @@
 This document will briefly describe what is the messages that have and should be passed between Neptus and the vehicle being used for the project.
 
 # Connecting to Neptus
-You can connect to Neptus by using either UDP or TCP protocols by sending IMC (https://github.com/LSTS/imc) protocol that is documented in http://lsts.pt/docs/imc/master/.
+You can connect to Neptus by using either UDP or TCP protocols by sending IMC (https://github.com/LSTS/imc) protocol that is documented in http://www.lsts.pt/docs/imc/master/.
 
 Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advertise itself and its connections by using broadcast and multicast. This is done by using multicast IP 224.0.75.69 on ports 30100 to 30104 with the [Announce](http://www.lsts.pt/docs/imc/master/Networking.html#announce) message. This allows Neptus also to know the available assets connected. Below there is an example for a Neptus instance. The relevant comm data is in bold at the services row.
 
@@ -52,7 +52,7 @@ Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advert
 
 This message also allows to get some data from the assets, namely its position, its name and IMC ID, and type. The services with the available comms that is available. In the above example, Neptus has TCP and UDP, and the vehicle only UDP. In the services this comm info is the minimum expected.
 
-This received Announce message will trigger Neptus to connect to the vehicle with the available protocol with IMC. The preference is UDP and then TCP (so the vehicle has a TCP server in this case). This means that Neptus will start sending (and expects receiving at the same rate) the [Heartbeat](http://lsts.pt/docs/imc/master/Networking.html#heartbeat) message every 1 second. The heartbeat will also allow to have a measure of the connectivity to the vehicle. [EstimatedState](http://lsts.pt/docs/imc/master/Navigation.html#estimated-state) is also expected but the frequency can be chosen by the sender vehicle.
+This received Announce message will trigger Neptus to connect to the vehicle with the available protocol with IMC. The preference is UDP and then TCP (so the vehicle has a TCP server in this case). This means that Neptus will start sending (and expects receiving at the same rate) the [Heartbeat](http://www.lsts.pt/docs/imc/master/Networking.html#heartbeat) message every 1 second. The heartbeat will also allow to have a measure of the connectivity to the vehicle. [EstimatedState](http://www.lsts.pt/docs/imc/master/Navigation.html#estimated-state) is also expected but the frequency can be chosen by the sender vehicle.
 
 The use of the Announce message will free a bit on setting the IPs by hand. But if that is not possible we can set a default IP on Neptus vehicle definition file. This files are located at the “vehicles-defs” folder. It has the name, IMC ID, comms info, and available maneuvers. We can just duplicate one of the existent file and modify it.
 
@@ -62,7 +62,7 @@ The IMC ID is a unique ID that matches to a asset with a unique name. These IDs 
 If you don’t have a IMC ID, apply for one at LSTS.
 
 # Levels of interface
-Neptus main interface to the vehicles is the IMC (https://github.com/LSTS/imc) protocol that is documented in http://lsts.pt/docs/imc/master/.
+Neptus main interface to the vehicles is the IMC (https://github.com/LSTS/imc) protocol that is documented in http://www.lsts.pt/docs/imc/master/.
 
 So for a perfect connection we have several categories described in the subsections bellow.
 
