@@ -76,7 +76,8 @@ This will described the state related messages to be sent by the vehicles:
 * [EstimatedState](http://www.lsts.pt/docs/imc/master/Navigation.html#estimated-state) (required, periodic, send the position and attitude of the vehicle)
 * [VehicleState](http://www.lsts.pt/docs/imc/master/Vehicle%20Supervision.html#vehicle-state) (highly advisable, periodic, vehicle sent, 1s)
 
-## This section is optional, but it serves to allow the execution of mission plans, not only to store it and execute them, but also to get some feedback on its execution.
+## Plan Execution and Report
+This section is optional, but it serves to allow the execution of mission plans, not only to store it and execute them, but also to get some feedback on its execution.
 * [PlanControl](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#plan-control) (required, Neptus sent, used to start and stop a plan, and send quick plans to a vehicle)
 * [Abort](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#abort) (optional, Neptus sent, used in case of emergency to stop all activity on the vehicle) 
 * [PlanControlState](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#plan-control-state) (required, periodic, send by vehicle, 1s)
