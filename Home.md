@@ -18,7 +18,7 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Install OpenCv library]]
 
 ## Basics
-* [[Neptus--to--Vehicles-Messages-Interface]]
+* [[Neptus--to--Vehicles-Messages-Interface]] **NEW**
 * [[Plotting tutorial]]
 
 ## Development cookbooks
