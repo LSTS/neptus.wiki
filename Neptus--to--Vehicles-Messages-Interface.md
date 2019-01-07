@@ -8,7 +8,7 @@ Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advert
 
 ## Announce (from Neptus)
 | Header	| 8 fields			|
-|:-:		|:-:				|
+|---		|---				|
 | sync 		| 65108 [0xFE54]		|
 | msgid		| 151  				|
 | size 		| 253 byte			|
@@ -19,7 +19,7 @@ Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advert
 | dst_ent	| 255  				|
 
 | Announce	| 7 fields			|
-|:-:		|:-:				|
+|---		|---				|
 | sys_name	| ccu-lsts-1-23			|
 | sys_type	| **CCU**			|
 | owner 	| 65535 			|
@@ -30,7 +30,7 @@ Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advert
 
 ## Announce (from vehicle with DUNE)
 | Header	| 8 fields			|
-|:-:		|:-:				|
+|---		|---				|
 | sync 		| 65108 [0xFE54]		|
 | msgid		| 151  				|
 | size 		| 330 byte			|
@@ -41,7 +41,7 @@ Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advert
 | dst_ent	| 255  				|
 
 | Announce	| 7 fields			|
-|:-:		|:-:				|
+|---		|---				|
 | sys_name	| lauv-noptilus-1		|
 | sys_type	| **UUV**			|
 | owner 	| 65535 			|
