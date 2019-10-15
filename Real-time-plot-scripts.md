@@ -38,7 +38,7 @@ Equivalent to:
 
 * **plotNEDFrom(double, double, double)** -  Changes the type of plot to a XY series, being the values the north and east offset from the given coordinates in the arguments to the latitude and longitude values reported from systems. The coordinates, latitude (first argument) and longitude (second argument) must be given in decimal degrees and the height in meters.
 
-![Position related methods plots.](https://drive.google.com/file/d/1aoOEw-G1NtDuGxMvZ3IZTMN_oaDoe0u9/view)
+![Position related methods plots.](https://www.lsts.pt/assets/images/Screenshot%20from%202019-04-04%2012-05-24.png)
 
 * **plotNEDFrom(Map, Map, Map,Map, Map, Map, Map, Map , Map)** - Changes the plot to a XY series comparing the coordinates in the arguments queries. The arguments order is: Queries for the reference latitude,longitude and height; followed by latitude, longitude, height, x ,y  and z offsets of the coordinates to compare. 
 Usage Example: 
