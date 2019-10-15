@@ -19,7 +19,8 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 
 ## Basics
 * [[Neptus--to--Vehicles-Messages-Interface]] **NEW**
-* [[Plotting tutorial]]
+* [[Real-time plot scripts]] **NEW**
+* [[Plotting tutorial]] 
 
 ## Development cookbooks
 * [[Setting up your environment]]
