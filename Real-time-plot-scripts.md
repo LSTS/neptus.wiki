@@ -1,6 +1,6 @@
 Users can script among systems real-time data and plot it using the Real-Time Plot plugin (Ctrl+U shortcut on the console). The Neptus real-time plot uses groovy scripts ([Groovy Language](https://groovy-lang.org/)) to access system data a plot in different forms on the chart.
 There are 2 types of plots: Time series and custom XY series, being the first one used by default. 
-Besides systems real-time data, methods from the java.Math library and all the native functionalities from groovy programming language. 
+Besides systems real-time data from IMC messages, methods from the java.Math library and all the native functionalities from groovy programming language are also available.  
 
 
 There are a few methods already defined or templates available under the Options Tab under the Settings button at the bottom of the plugin panel. The methods are organized in 4  categories: System available IMC messages, math formulas embedded in a closure to be applied to systems data, plot properties (i.e. XY series or time series) or locally stored scripts.
