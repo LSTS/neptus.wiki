@@ -14,6 +14,20 @@ Plugin properties are available at the bottom and also in the advanced Neptus co
 
 * **apply(Map, function)** - Applies the function in argument to the list of values from the map of systems and data. For instance, the Map argument can be a variable from the msgs call.
 
+* **apply(Map, Map, function, [String])** - Applies the function in argument to both lists of values from the map of systems and data. This method uses the system id as key to combine values from both lists. The name argument is optional. Only the values from the systems which appears on both maps are plotted. 
+
+```
+s = value("EstimatedState.depth")
+addTimeSeries s
+
+t = value("EstimatedState.alt")
+addTimeSeries t
+
+res = apply(s,t,sum)
+
+addTimeSeries res
+```
+
 * **xyseries(Map,Map,[String])** - Adds an serie new XY serie to the plot, specifying the name if the data should be sorted. The first map values are used for the X axis and the second for the Y axis. The name argument is optional. Only the values from the systems which appears on both maps are plotted. 
 
 * **addTimeSeries(Map,[String])** - Adds a time series to the current time series plot. The last argument specifies the series name which value by default is in the form: <IMCMessage.[Entity].Field>.
