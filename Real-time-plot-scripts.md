@@ -28,7 +28,7 @@ res = apply(s,t,sum)
 addTimeSeries res
 ```
 
-* **xyseries(Map,Map,[String])** - Adds an serie new XY serie to the plot, specifying the name if the data should be sorted. The first map values are used for the X axis and the second for the Y axis. The name argument is optional. Only the values from the systems which appears on both maps are plotted. 
+* **xyseries(Map,Map,[String])** - Adds a new XY serie to the plot, specifying the name. The first map values are used for the X axis and the second for the Y axis. The name argument is optional. Only the values from the systems which appears on both maps are plotted. 
 
 * **addTimeSeries(Map,[String])** - Adds a time series to the current time series plot. The last argument specifies the series name which value by default is in the form: <IMCMessage.[Entity].Field>.
 
