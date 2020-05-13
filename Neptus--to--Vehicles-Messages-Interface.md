@@ -81,6 +81,8 @@ This section is optional, but it serves to allow the execution of mission plans,
 * [PlanControl](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#plan-control) (required, Neptus sent, used to start and stop a plan, and send quick plans to a vehicle)
 * [Abort](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#abort) (optional, Neptus sent, used in case of emergency to stop all activity on the vehicle) 
 * [PlanControlState](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#plan-control-state) (required, periodic, send by vehicle, 1s)
+* [ManeuverControlState](https://www.lsts.pt/docs/imc/master/Maneuvering.html#maneuver-control-state) (required, periodic, send by vehicle, 1s)
+* [PathControlState](https://www.lsts.pt/docs/imc/master/Guidance.html#path-control-state) (required, periodic, send by vehicle, 1s)
 
 There is a notion of a plan database that serves the purpose of storing a list of plans on a vehicle. The implementation is not imposed, and it's governed by the following messages:
 * [PlanDB](http://www.lsts.pt/docs/imc/master/Plan%20Supervision.html#plan-db) (required, query by Neptus, used to interact with the vehicle, there are internal IMC messages used that is described on the definition of the PlanDB message)
