@@ -4,7 +4,8 @@ This document will briefly describe what is the messages that have and should be
 # Connecting to Neptus
 You can connect to Neptus by using either UDP or TCP protocols by sending IMC (https://github.com/LSTS/imc) protocol that is documented in http://www.lsts.pt/docs/imc/master/.
 
-Neptus uses port 6001 (by default) open for both UDP and TCP. In order to advertise itself and its connections by using broadcast and multicast. This is done by using multicast IP 224.0.75.69 on ports 30100 to 30104 with the [Announce](http://www.lsts.pt/docs/imc/master/Networking.html#announce) message. This allows Neptus also to know the available assets connected. Below there is an example for a Neptus instance. The relevant comm data is in bold at the services row.
+Neptus uses port 6001 (by default) open for both UDP and TCP to exchange data with vehicles. Neptus sends "announce" messages on ports 30100 to 30104 at multicast address 224.0.75.69 and broadcast, to advertise itself and its connections.
+This is done by using multicast IP 224.0.75.69 on ports 30100 to 30104 with the [Announce](http://www.lsts.pt/docs/imc/master/Networking.html#announce) message. This allows Neptus also to know the available assets connected. Below there is an example for a Neptus instance. The relevant comm data is in bold at the services row.
 
 ## Announce (from Neptus)
 | Header	| 8 fields			|
