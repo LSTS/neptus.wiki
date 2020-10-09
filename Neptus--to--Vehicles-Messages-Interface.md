@@ -56,6 +56,11 @@ This received Announce message will trigger Neptus to connect to the vehicle wit
 
 The use of the Announce message will free a bit on setting the IPs by hand. But if that is not possible we can set a default IP on Neptus vehicle definition file. This files are located at the “vehicles-defs” folder. It has the name, IMC ID, comms info, and available maneuvers. We can just duplicate one of the existent file and modify it.
 
+The Announce is sent on ports that need to be fixed [30100-30104] on multicast address 224.0.75.69 and by broadcast. This is to allow any system to listen to one of the ports [30100-30104]. This is mandatory and allows for any system to understand who is around. The info on the Announce allows us to understand how and where to connect to that system. The vehicle can use UDP or/and TCP on ANY port. These ports are announced on the Announce message. Despite this can be any port, we for the vehicles/DUNE use the 6002 and for Neptus 6001. Vehicles tend to use mainly UDP and TCP tends only to be available on DUNE for the backseat.
+
+So only the [30100-30104] ports and multicast IP are fixed, the rest as long as you announce it can be flexible.
+
+
 # IMC ID
 The IMC ID is a unique ID that matches to a asset with a unique name. These IDs are available at https://github.com/LSTS/imc/blob/master/IMC_Addresses.xml and follows the scheme descrived at https://github.com/LSTS/imc/blob/master/IMC_Addressing_Scheme.txt.
 
