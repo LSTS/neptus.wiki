@@ -1,3 +1,7 @@
+**NOTE**
+
+**As from October 23rd, 2020, Neptus requires Gradle build system.**
+
 ## Introduction
 
 Neptus has been developed and thouroughly tested by LSTS for commanding and controlling fleets of unmanned vehicles. Neptus supports AUVs, UAVs, ROVs, ASVs and different types of non-actuated sensors. Operators not only can use Neptus to observe real-time data of networked vehicles but also to revise data from previous missions, plan and simulate future missions to be executed by one or several vehicles.
