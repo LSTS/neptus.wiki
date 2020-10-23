@@ -1,4 +1,4 @@
-Neptus requires an installation of the [Apache Ant](http://ant.apache.org/) build system for compilation. In adition you have to have git on the PATH in the shell you run ant.
+Neptus requires Gradle build system (**as from October 23rd, 2020**) for compilation (no installation needed). In addition you have to have git on the PATH in the shell you run Gradle.
 
 Open a command-line prompt clone neptus into a folder of your choosing:
 
@@ -6,11 +6,11 @@ Open a command-line prompt clone neptus into a folder of your choosing:
     Cloning into 'neptus'...
     (...)
 
-Inside the directory of the cloned project, run `ant`:
+Inside the directory of the cloned project, run `gradlew`:
 
     $> cd neptus
-    $> ant
-    Buildfile: /home/user/neptus/build.xml
+    $> ./gradlew
+    Buildfile: /home/user/neptus/build.gradle
     (...)
 
 The previous step will compile and package the code into jar files. To start the Neptus workspace see [[Running]].
