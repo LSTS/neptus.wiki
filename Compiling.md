@@ -11,6 +11,7 @@ Inside the directory of the cloned project, run `gradlew`:
     $> cd neptus
     $> ./gradlew
     Buildfile: /home/user/neptus/build.gradle
+    Check the BUILD.md for details.
     (...)
 
 The previous step will compile and package the code into jar files. To start the Neptus workspace see [[Running]].
