@@ -1,6 +1,7 @@
 **NOTE**
 
 **As from October 23rd, 2020, Neptus requires Gradle build system.**
+_Check the branch for what build system is in use, if Ant or Gradle._
 
 ## Introduction
 
