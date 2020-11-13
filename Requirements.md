@@ -8,4 +8,4 @@ Neptus requires a Java Runtime (version 1.8) for execution. For compilation, Nep
 
 For newer version of Neptus compiles with Gradle, Java 11 can be used.
 
-To compile and package the code into jar files follow to [[Compile]]. To start the Neptus see [[Running]].
+To compile and package the code into jar files follow to [[Compiling]]. To start the Neptus see [[Running]].
