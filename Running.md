@@ -19,4 +19,4 @@ To open a console (replace `./neptus` with `neptus.bat` if you're in Windows):
     $> ./neptus -f <path to .ncon file that has console layout definition>
 
 
-
+The check the requirements see [[Requirements]]. To compile and package the code into jar files follow to [[Compiling]].
