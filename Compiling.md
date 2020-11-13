@@ -14,4 +14,4 @@ Inside the directory of the cloned project, run `gradlew`:
     Check the BUILD.md for details.
     (...)
 
-The previous step will compile and package the code into jar files. To start the Neptus see [[Running]].
+The check the requirements see [[Requirements]]. To start the Neptus see [[Running]].
