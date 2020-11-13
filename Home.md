@@ -17,6 +17,7 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Requirements]]
 * [[Compiling]]
 * [[Running]]
+* [[Installing]]
 
 ## Install dependencies
 * [[Install vtk library]]
