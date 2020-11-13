@@ -15,5 +15,3 @@ Inside the directory of the cloned project, run `gradlew`:
     Buildfile: /home/user/neptus/build.gradle
     Check the BUILD.md for details.
     (...)
-
-The check the requirements see [[Requirements]]. To start the Neptus see [[Running]].
