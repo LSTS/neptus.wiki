@@ -1,3 +1,5 @@
+_[[Requirements]] | [[Compiling]] | Running | [[Installing]]_
+
 To start a Neptus Workspace under Linux or MacOSX, open a command-line prompt and, inside the Neptus folder type:
 
     $> ./neptus
