@@ -1,3 +1,5 @@
+_Requirements | [[Compiling]] | [[Running]] | [[Installing]]_
+
 In order to run Neptus, you should have at least 1 GB of available RAM memory, a 1GHz CPU and 512 MB of hard drive space. For better performance, it is recommended that you have 2 GB of available RAM memory, an Intel Core i3 or better CPU, an accelerated graphics card (for 3D visualizations) and extra disk space for storing incoming vehicle data.
 
 Neptus supports both 32 and 64 bit architectures and is continuously tested under Windows and Linux operating systems.
