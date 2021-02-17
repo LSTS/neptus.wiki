@@ -24,7 +24,7 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 * [[Install OpenCv library]]
 
 ## Basics
-* [[Neptus--to--Vehicles-Messages-Interface]] **NEW**
+* [[Neptus--to--Vehicles-Messages-Interface]]
 * [[Real-time plot scripts]] **NEW**
 * [[Plotting tutorial]] 
 
