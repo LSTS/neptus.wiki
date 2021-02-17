@@ -41,7 +41,7 @@ Transports = Temperature
         ```
         Ahh, much better: now each of the two producers have their own line in the plot.
 
-**THE FOLLOWING SECTION USES THE OLD PLOTTING API, CHECK THE NEW WAY HERE: [[Real-time plot scripts]]**
+**THE FOLLOWING SECTIONs USES THE OLD PLOTTING API, CHECK THE NEW WAY HERE: [[Real-time plot scripts]]**
 
 ### Using multiple Real-Time plots
 To illustrate a point, we will adjust the temperature from the two tasks, by adjusting 
