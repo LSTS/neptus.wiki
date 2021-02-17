@@ -1,4 +1,4 @@
-This is a guide for the scripts in Groovy Language used in Neptus to generate custom plots in the Mission Analysis and Review tool (MRA).
+This is a guide for the scripts in [Groovy Language](https://groovy-lang.org/) used in Neptus to generate custom plots in the Mission Analysis and Review tool (MRA).
 These scripts can also be used in a [bash program](https://github.com/LSTS/neptus/blob/develop/helper-scripts/script-log.sh) under the helper-script/ directory to perform custom calculations that does not require GUI and plots.
 
  The scripts originate from time series which are presented in a chart with a configurable title. There is a set of custom methods available to access the logs data and also methods from the java.Math library and all the native functionalities from Groovy programming language.
@@ -100,7 +100,7 @@ There are a few closures already defined that can be applied to queried time ser
 
 ## IMC Rpm Messages plot - Average and markers usage
 
-`
+```
 title "RPM"
 
 plot "Rotation/mins":"Rpm.value"
@@ -110,11 +110,12 @@ plotRangeMarker "RPM-avg", avg
 
 low = getTimeSeriesMinTime "Rotation/mins"
 plotDomainMarker "Lowest RPM", low
-`
+
+```
 
 ## Conversion to degrees - Applying closures to time series
 
-`
+```
 title "Heading Degrees"
 addQuery "EstimatedState.psi" 
 
@@ -131,11 +132,11 @@ plot desired_hD
 dev = apply ("Deviation", "DesiredHeading", "Heading",diff)
 plot dev
 
-`
+```
 
 ## Conversion to degrees - Marking samples above threshold
 
-`
+```
 title "Heading Degrees"
 
 devs = 0      // # of samples above threshold
@@ -161,10 +162,11 @@ res
 dev = apply ("Deviation", "DesiredHeading", "Heading",diffDeg)
 plot dev
 
-`
+```
 
 ## Neptus MRA Control [script](https://github.com/LSTS/neptus/blob/develop/conf/mraplots/control) 
-`
+
+```
 title "Control vs Desired"
 
 heading = "EstimatedState.psi" 
@@ -187,12 +189,12 @@ plot "Roll":  roll
 
 desired_roll = "DesiredRoll.value" 
 plot "DesiredRoll": desired_roll
-`
+```
 
 ## Usage in bash version 
 In helper-script/script-log.sh
 
-`
+```
 title "Analysis Script"
 
 //PARAMETERS
@@ -249,9 +251,11 @@ max_bias_psi_rad,align_time]
 }
 writer.flush()
 writer.close()                                   
-`
+``` 
 
 * Command usage: 
+
 `# bash helper-scripts/script-log.sh [Path to Data.lsf file] conf/mraplots/script`
+
 Replace [Path to Data.lsf file] with the path to the log you want to use.
 
