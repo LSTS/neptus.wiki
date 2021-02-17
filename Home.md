@@ -26,7 +26,7 @@ Neptus provides a comprehensive distributed environment where operators and vehi
 ## Basics
 * [[Neptus--to--Vehicles-Messages-Interface]]
 * [[Real-time plot scripts]] **NEW**
-* [[Plotting tutorial]] 
+* [[Plotting Setup Tutorial]] 
 * [[Mission Analysis and Review Scripts]] **NEW**
 
 ## Development cookbooks
