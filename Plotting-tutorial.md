@@ -40,6 +40,9 @@ Transports = Temperature
         temperature_p2: ${Temperature.Producer2.value};
         ```
         Ahh, much better: now each of the two producers have their own line in the plot.
+
+**THE FOLLOWING SECTION USES THE OLD PLOTTING API, CHECK THE NEW WAY HERE: [[Real-time plot scripts]]**
+
 ### Using multiple Real-Time plots
 To illustrate a point, we will adjust the temperature from the two tasks, by adjusting 
     *	Open _System configuration_ for the *x8-00*, and check _Access developer parameters_. A list of Tasks, and their corresponding parameters, should appear.
