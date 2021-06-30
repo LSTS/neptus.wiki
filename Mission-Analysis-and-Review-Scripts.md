@@ -28,7 +28,7 @@ plot(LinkedHashMap<String, String>) - adds a list of time series to the plot cha
 
 * **apply**(String, String, String, closure) - applies the function in the closure using the data indexed by argument 1 and 2 in the same order. The first argument is the identifier for the resulted timeseries.
 
-* **crop**(String, double[, double]) - crops and plots the timeseries, identified by the id in the first argument, to the interval defined in the other 2 arguments which represents the timestamps interval limits. If the last argument is not provided it will crop only the beginning of the timeseries. Zero values on the timestamp invalidates the argument and, in the case of the beginning of the time interval, invalidates the Timeseries.
+* **crop**(String, double[, double]) - crops and plots the timeseries, identified by the id in the first argument, to the interval defined in the other 2 arguments which represents the timestamps interval limits. If the last argument is not provided it will crop only the beginning of the timeseries. Zero values on the timestamp invalidates the argument and, in the case of the beginning of the time interval, invalidates the timeseries. All timestamps must be in UTC as the systems logs.
 
 * **crop**(String, String[, String]) - crops and plots the timeseries, identified by the id in the first argument, to the interval defined in the other 2 arguments which represents the date time interval limits. If the last argument is not provided it will crop only the beginning of the timeseries. The string has to be in the following format: 
       `dd-MM-yyyy HH:mm:ss.SSS z` 
