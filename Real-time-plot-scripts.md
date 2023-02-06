@@ -88,6 +88,12 @@ Usage Example:
 * **prod** - returns the product of the two arguments it receives.
 * **div** - returns  the division of the two arguments it receives or NaN in division by zero.
 * **state(“field”)** - Retrieves a Map with selected system(s) and EstimatedState values from a specific field.
+* **toDegrees** - This closures transforms radian to degrees.
+* **toRadians** - This closures transforms degrees to radian.
+* **normalizeAngleDegrees180** - This closures normalizes an angle between -180 and 180.
+* **normalizeAngleDegrees360** - This closures normalizes an angle between 0 and 360.
+* **normalizeAngleDegreesPi** - This closures normalizes an angle between -Pi and Pi.
+* **normalizeAngleDegrees2Pi** - This closures normalizes an angle between 0 and 2Pi.
 
 ## Error Treatment
 
