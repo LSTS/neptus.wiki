@@ -100,7 +100,7 @@ There are a few closures already defined that can be applied to queried time ser
 
 ## IMC Rpm Messages plot - Average and markers usage
 
-```
+```groovy
 title "RPM"
 
 plot "Rotation/mins":"Rpm.value"
@@ -115,7 +115,7 @@ plotDomainMarker "Lowest RPM", low
 
 ## Conversion to degrees - Applying closures to time series
 
-```
+```groovy
 title "Heading Degrees"
 addQuery "EstimatedState.psi" 
 
@@ -136,7 +136,7 @@ plot dev
 
 ## Conversion to degrees - Marking samples above threshold
 
-```
+```groovy
 title "Heading Degrees"
 
 devs = 0      // # of samples above threshold
@@ -166,7 +166,7 @@ plot dev
 
 ## Neptus MRA Control [script](https://github.com/LSTS/neptus/blob/develop/conf/mraplots/control) 
 
-```
+```groovy
 title "Control vs Desired"
 
 heading = "EstimatedState.psi" 
@@ -194,7 +194,7 @@ plot "DesiredRoll": desired_roll
 ## Usage in bash version 
 In helper-script/script-log.sh
 
-```
+```groovy
 title "Analysis Script"
 
 //PARAMETERS
