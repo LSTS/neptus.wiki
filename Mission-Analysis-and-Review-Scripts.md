@@ -81,7 +81,9 @@ plot(LinkedHashMap<String, String>) - adds a list of time series to the plot cha
 
 There are a few closures already defined that can be applied to queried time series as functions. Closures in Groovy can be defined in the following way:
 
-     ` def closure = {arg1 -> method(arg1)}` 
+```groovy
+def closure = {arg1 -> method(arg1)}
+``` 
 
 ## Error Treatment
 
@@ -192,7 +194,7 @@ plot "DesiredRoll": desired_roll
 ```
 
 ## Usage in bash version 
-In helper-script/script-log.sh
+In `helper-script/script-log.sh`
 
 ```groovy
 title "Analysis Script"
@@ -255,7 +257,9 @@ writer.close()
 
 * Command usage: 
 
-`# bash helper-scripts/script-log.sh [Path to Data.lsf file] conf/mraplots/script`
+```shell
+# bash helper-scripts/script-log.sh [Path to Data.lsf file] conf/mraplots/script
+```
 
 Replace [Path to Data.lsf file] with the path to the log you want to use.
 
