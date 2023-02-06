@@ -16,7 +16,7 @@ Plugin properties are available at the bottom and also in the advanced Neptus co
 
 * **apply(Map, Map, function, [String])** - Applies the function in argument to both lists of values from the map of systems and data. This method uses the system id as key to combine values from both lists. The name argument is optional. Only the values from the systems which appears on both maps are plotted. 
 
-```
+```groovy
 s = value("EstimatedState.depth")
 addTimeSeries s
 
@@ -56,7 +56,7 @@ Equivalent to:
 
 * **plotNEDFrom(Map, Map, Map,Map, Map, Map, Map, Map , Map)** - Changes the plot to a XY series comparing the coordinates in the arguments queries. The arguments order is: Queries for the reference latitude,longitude and height; followed by latitude, longitude, height, x ,y  and z offsets of the coordinates to compare. 
 Usage Example: 
-```
+```groovy
 toDegree = {rad -> Math.toDegrees rad}
 def l0  = apply ( value ("SimulatedState.lat"), toDegree)
 def ln0 = apply ( value ("SimulatedState.lon"), toDegree)
