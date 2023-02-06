@@ -13,6 +13,10 @@ All the methods that manipulates the system's data receives the identifier for t
  ## Plot related
 * **title**(String) - sets the title for the chart being created on the script.
 
+* **axis**(String) - sets the first axis name. (axis 0)
+
+* **axis**(int, String) - sets the __n__ axis name. __n__ ∈ [1,..[
+
 * **addQuery**(LinkedHashMap<String, String>) - Adds data (time series) from the systems indexing by the first argument of the tuple list. The second argument of the tuple specifies the IMC data being queried in the form <IMCMessage.[Entity].Field>.
 
 * **addQuery**(String, String) - The argument is in the form: <IMCMessage.[Entity].Field> being the Entity an optional parameter on the query.
@@ -20,13 +24,17 @@ plot(LinkedHashMap<String, String>) - adds a list of time series to the plot cha
 
 * **plot**(String...) - adds a list of time series to the plot chart, indexing it  by the query in the argument of the tuple in the list.
 
+* **plot**(int, String...) - adds a list of time series to the plot __n__ (__n__ ∈ [1,..[) chart, indexing it  by the query in the argument of the tuple in the list.
+
 * **plot**(TimeSeries) - adds the time series in the arguments to the chart plot. 
 
-* **apply**(String, closure) - applies the function in the closure to the indexed query specified in the arguments. Keeps the original name of the time series. This method returns a time series to be plotted, e.g. using the plot method.
+* **plot**(int, TimeSeries) - adds the time series in the arguments to the chart plot __n__ (__n__ ∈ [1,..[). 
 
-* **apply**(String, String, closure) -  does the same as the above method but indexing the originated time series with other name, specified in the first argument. This method returns a time series to be plotted, e.g. using the plot method.
+* **apply**(String, closure...) - applies the function in the closure to the indexed query specified in the arguments. Keeps the original name of the time series. This method returns a time series to be plotted, e.g. using the plot method.
 
-* **apply**(String, String, String, closure) - applies the function in the closure using the data indexed by argument 1 and 2 in the same order. The first argument is the identifier for the resulted timeseries.
+* **apply**(String, String, closure...) -  does the same as the above method but indexing the originated time series with other name, specified in the first argument. This method returns a time series to be plotted, e.g. using the plot method.
+
+* **apply**(String, String, String, closure...) - applies the function in the closure using the data indexed by argument 1 and 2 in the same order. The first argument is the identifier for the resulted timeseries.
 
 * **crop**(String, double[, double]) - crops and plots the timeseries, identified by the id in the first argument, to the interval defined in the other 2 arguments which represents the timestamps interval limits. If the last argument is not provided it will crop only the beginning of the timeseries. Zero values on the timestamp invalidates the argument and, in the case of the beginning of the time interval, invalidates the timeseries. All timestamps must be in UTC as the systems logs.
 
@@ -77,6 +85,20 @@ plot(LinkedHashMap<String, String>) - adds a list of time series to the plot cha
 * **div**: This closures divides 2 numbers received as argument, if the second argument is zero it return NaN.
 
 * **mult**: This closures multiplies 2 numbers received as argument.
+
+* **toDegrees**: This closures transforms radian to degrees.
+
+* **toRadians**: This closures transforms degrees to radian.
+
+* **normalizeAngleDegrees180**: This closures normalizes an angle between -180 and 180.
+
+* **normalizeAngleDegrees360**: This closures normalizes an angle between 0 and 360.
+
+* **normalizeAngleDegreesPi**: This closures normalizes an angle between -Pi and Pi.
+
+* **normalizeAngleDegrees2Pi**: This closures normalizes an angle between 0 and 2Pi.
+
+
 
 
 There are a few closures already defined that can be applied to queried time series as functions. Closures in Groovy can be defined in the following way:
