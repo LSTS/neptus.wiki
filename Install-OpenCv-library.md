@@ -1,9 +1,9 @@
 ### Install the OpenCv Library on your OS
-OpenCV - [http://opencv.org/] - open-source software for image processing and visualization.
+OpenCV - [https://opencv.org/] - open-source software for image processing and visualization.
 
 ## Relevant Information
-- OpenCv usage on Neptus, in Linux OS, was only tested with 2.4.x versions, latest version may not work properly.
-- OpenCv usage on Neptus, in Windows OS, was only tested with 2.4.11 version.
+- OpenCv usage on Neptus, in Linux OS, was only tested with 4.x.x versions, latest version may not work properly.
+- OpenCv usage on Neptus, in Windows OS, was only tested with 4.8.0 version.
 
 ## Ubuntu, Mint, Debian
 
