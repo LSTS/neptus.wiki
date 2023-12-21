@@ -7,15 +7,12 @@ OpenCV - [http://opencv.org/] - open-source software for image processing and vi
 
 ## Ubuntu, Mint, Debian
 
-sudo apt-get install libopencv2.4-jni
+sudo apt-get install libopencv4.5d-jni
 
 
 ## Windows
 
-### For Win 32 bits
-
- - Run [OpenCV-2.4.11-x86-32bit.exe](https://drive.google.com/open?id=0BwIqQZURsztKeFE4bzRqLUZtSDA) and select Program Files location, to extract OpenCv.
-
 ### For Win 64 bits
 
- - Run [OpenCV-2.4.11-x64-64bit.exe](https://drive.google.com/open?id=0BwIqQZURsztKbExQMVhNbkVwU3M) and select Program Files location, to extract OpenCv.
+ - Run [opencv-4.8.0-windows.exe](https://github.com/opencv/opencv/releases/download/4.8.0/opencv-4.8.0-windows.exe) and select Program Files location, to extract OpenCv.
+ - Or alternative [opencv-4.8.0-windows.exe](http://www.lsts.pt/bin) and select Program Files location, to extract OpenCv.
