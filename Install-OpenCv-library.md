@@ -7,7 +7,7 @@ OpenCV - [opencv.org](https://opencv.org/) - open-source software for image proc
 
 ## Ubuntu, Mint, Debian
 
-sudo apt-get install libopencv4.5d-jni
+sudo apt install libopencv4.5d-jni
 
 
 ## Windows
