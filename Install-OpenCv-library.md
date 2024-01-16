@@ -16,3 +16,4 @@ sudo apt install libopencv4.5d-jni
 
  - Run [opencv-4.8.0-windows.exe](https://github.com/opencv/opencv/releases/download/4.8.0/opencv-4.8.0-windows.exe) and select Program Files location, to extract OpenCv. (if needed install the [Microsoft Visual C++ Redistributable package](https://aka.ms/vs/17/release/vc_redist.x64.exe)).
  - Or alternative [opencv-4.8.0-windows.exe](https://www.lsts.pt/bin/opencv/v4.8.0-x64_x86/opencv-4.8.0-windows.exe) and select Program Files location, to extract OpenCv (if needed install the [Microsoft Visual C++ Redistributable package](https://www.lsts.pt/bin/opencv/v4.8.0-x64_x86/VC16-17_redist.x64.exe)).
+ - To have support for the [SRT](https://www.haivision.com/products/srt-secure-reliable-transport/) format you need to patch (unzip on top your windows installation the following [zip path](https://www.lsts.pt/bin/opencv/v4.8.0-x64_x86/opencv-4.8.0-windows-patch_for_srt.zip) (replaces with a DLL compiled with SRT support).
